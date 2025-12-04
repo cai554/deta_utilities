@@ -1,0 +1,12 @@
+{
+  "domain": "deta_utilities",
+  "name": "大连德泰水电燃气查询",
+  "version": "1.0.0",
+  "documentation": "https://github.com/your-repo/deta_utilities",
+  "issue_tracker": "https://github.com/your-repo/deta_utilities/issues",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": ["@yourusername"],
+  "config_flow": true,
+  "iot_class": "cloud_polling"
+}
